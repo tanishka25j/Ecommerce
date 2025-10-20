@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "cloud-storage-brick-1",
+      "description": "Primary image for Cloud Storage Brick",
+      "imageUrl": "https://images.unsplash.com/photo-1694857872162-c12a9bb5d6ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwaGFyZHdhcmV8ZW58MHx8fHwxNzYwODk3MzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech hardware"
+    },
+    {
+      "id": "cloud-storage-brick-2",
+      "description": "Secondary image for Cloud Storage Brick",
+      "imageUrl": "https://images.unsplash.com/photo-1601070124916-5ad3dd628d28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtaW5pbWFsaXN0JTIwZ2FkZ2V0fGVufDB8fHx8MTc2MDk3NDExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist gadget"
+    },
+    {
+      "id": "server-rack-lamp-1",
+      "description": "Primary image for Server Rack Lamp",
+      "imageUrl": "https://images.unsplash.com/photo-1717172448983-2b0c098be9f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBsYW1wfGVufDB8fHx8MTc2MDkyNDU4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern lamp"
+    },
+    {
+      "id": "server-rack-lamp-2",
+      "description": "Secondary image for Server Rack Lamp",
+      "imageUrl": "https://images.unsplash.com/photo-1621743018966-29194999d736?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkZXNrJTIwc2V0dXB8ZW58MHx8fHwxNzYwOTY1NzYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk setup"
+    },
+    {
+      "id": "kubernetes-coasters-1",
+      "description": "Primary image for Kubernetes Coasters",
+      "imageUrl": "https://images.unsplash.com/photo-1652339883031-287817dddbe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkcmluayUyMGNvYXN0ZXJzfGVufDB8fHx8MTc2MDk3NDExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drink coasters"
+    },
+    {
+      "id": "vpc-rug-1",
+      "description": "Primary image for VPC Rug",
+      "imageUrl": "https://images.unsplash.com/photo-1726206916294-80798fc3b631?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxhYnN0cmFjdCUyMHJ1Z3xlbnwwfHx8fDE3NjA5NzA1MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract rug"
+    },
+    {
+      "id": "api-gateway-perfume-1",
+      "description": "Primary image for API Gateway Perfume",
+      "imageUrl": "https://images.unsplash.com/photo-1585218356022-6a53145f56f6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJmdW1lJTIwYm90dGxlfGVufDB8fHx8MTc2MDk2Mzk0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "perfume bottle"
+    },
+    {
+      "id": "docker-whale-plushie-1",
+      "description": "Primary image for Docker Whale Plushie",
+      "imageUrl": "https://images.unsplash.com/photo-1584858820878-ca1d45fb15b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdHVmZmVkJTIwYW5pbWFsfGVufDB8fHx8MTc2MDk3NDExNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "stuffed animal"
+    },
+    {
+      "id": "ci-cd-pipeline-mug-1",
+      "description": "Primary image for CI/CD Pipeline Mug",
+      "imageUrl": "https://images.unsplash.com/photo-1616241673347-67fb5dfa3167?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBtdWd8ZW58MHx8fHwxNzYwODUyNjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee mug"
+    },
+    {
+      "id": "load-balancer-scale-1",
+      "description": "Primary image for Load Balancer Scale",
+      "imageUrl": "https://images.unsplash.com/photo-1730860466033-3d891e5bcafd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxraXRjaGVuJTIwc2NhbGV8ZW58MHx8fHwxNzYwOTIxNjM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen scale"
+    }
+  ]
 }
